@@ -16,16 +16,14 @@ The analysis examines total sales, historical performance bonuses, customer acco
 
 ## Dashboard Preview
 
-## Dashboard Preview
-
 ### 1. Distribution of Variables
-![Distribution Analysis](Documentation/Distribution-Analysis)
+![Distribution Analysis](Documentation/Distribution-Analysis.png)
 
 ### 2. Variable Relationships
-![Variable Relationships](Documentation/Variable-Relationships)
+![Variable Relationships](Documentation/Variable-Relationships.png)
 
 ### 3. Individual Salesperson Comparisons
-![Sales Performance](Documentation/Sales-Performance-Dashboard)
+![Sales Performance](Documentation/Sales-Performance-Dashboard.png)
 
 ## Key Performance Indicators
 
