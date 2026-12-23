@@ -16,11 +16,16 @@ The analysis examines total sales, historical performance bonuses, customer acco
 
 ## Dashboard Preview
 
-The Power BI report includes three analysis pages:
+## Dashboard Preview
 
-1. **Distribution of Variables** – Histograms examining sales, bonuses, customer accounts, and years of experience.
-2. **Variable Relationships** – Six scatter plots comparing quantitative variables.
-3. **Individual Comparisons** – Bar charts and KPI cards comparing salesperson performance.
+### 1. Distribution of Variables
+![Distribution Analysis](Documentation/Distribution-Analysis)
+
+### 2. Variable Relationships
+![Variable Relationships](Documentation/Variable-Relationships)
+
+### 3. Individual Salesperson Comparisons
+![Sales Performance](Documentation/Sales-Performance-Dashboard)
 
 ## Key Performance Indicators
 
